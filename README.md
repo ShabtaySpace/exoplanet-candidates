@@ -6,7 +6,7 @@ Transiting planet candidates found in public TESS images by **Ori Shabtay**, ind
 
 | Candidate | Period (days) | Radius | Light received (Earth = 1) | Where | Archived |
 |---|---|---|---|---|---|
-| **TIC 233744552.01** | 33.52276 ± 0.00017 | 2.55 ± 0.13 Earth | 1.00 ± 0.11 | [branch TIC-233744552.01](../../tree/TIC-233744552.01) | Zenodo, being prepared |
+| **TIC 233744552.01** | 33.52276 ± 0.00017 | 2.55 ± 0.13 Earth | 1.00 ± 0.11 | [branch TIC-233744552.01](../../tree/TIC-233744552.01) | [10.5281/zenodo.25833510](https://doi.org/10.5281/zenodo.25833510) |
 | **TIC 249236416.01** | 10.171534 ± 0.000021 | 0.95 ± 0.05 Jupiter | | [separate repository](https://github.com/ShabtaySpace/tess-two-planet-candidates) | [10.5281/zenodo.25792629](https://doi.org/10.5281/zenodo.25792629) |
 | **TIC 189531638.01** | 2.896139 ± 0.000004 | 1.61 ± 0.09 Earth | | [separate repository](https://github.com/ShabtaySpace/tess-two-planet-candidates) | [10.5281/zenodo.25792629](https://doi.org/10.5281/zenodo.25792629) |
 
