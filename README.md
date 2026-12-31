@@ -2,6 +2,8 @@
 
 **Ori Shabtay**, independent researcher. Version 1.0.
 
+Archived on Zenodo: [doi.org/10.5281/zenodo.25833510](https://doi.org/10.5281/zenodo.25833510), which always leads to the newest version.
+
 **Names:** TIC 233744552 is the star. TIC 233744552.01 is the candidate that orbits it. The ending .01 is our own label, not an official number.
 
 Result of an independent search of public TESS images. **TIC 233744552.01 is a candidate. It is not a confirmed or validated planet, because no mass has been measured and no second telescope has seen the dip.** This record has not been peer reviewed.
