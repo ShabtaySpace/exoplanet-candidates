@@ -5,7 +5,6 @@ type: dataset
 authors:
   - family-names: Shabtay
     given-names: Ori
-version: "1.0"
+version: "1.1"
 license: CC-BY-4.0
 doi: 10.5281/zenodo.25833510
-date-released: 2026-12-31
