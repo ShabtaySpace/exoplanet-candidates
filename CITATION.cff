@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+title: "A temperate sub-Neptune candidate at the inner edge of the habitable zone of a red dwarf in a wide pair"
+type: dataset
+authors:
+  - family-names: Shabtay
+    given-names: Ori
+version: "1.0"
+license: CC-BY-4.0

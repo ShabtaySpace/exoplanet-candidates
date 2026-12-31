@@ -1,0 +1,33 @@
+Statement of Ori Shabtay, 31 December 2026
+
+I, Ori Shabtay, hold the result named below on this date. It describes one transiting planet
+candidate found in public TESS images. It is not a confirmed planet, because no mass is measured.
+
+TIC 233744552.01, a candidate of the star TIC 233744552 (Gaia DR4 2256581009935923584):
+   a dip of 0.36 +- 0.03 % at its middle, every 33.52276 +- 0.00017 days,
+   mid-transit BJD 2459679.6810 +- 0.0036, radius 2.55 +- 0.13 Earth if it circles this star.
+   It would receive 1.00 +- 0.11 of the Earth's light. The star has a companion,
+   TIC 233744553, 8.1 arcseconds away. If the dip came from the companion, the object would be
+   larger and colder.
+   I found no earlier report of this signal.
+
+The next transits are predicted for (UTC, +- 15 minutes): 17 January 2027 08:44, 19 February 21:17,
+25 March 09:49, 27 April 22:22, 31 May 10:54.
+
+A test of the companion with data of the ATLAS survey was ordered, and its rule is fixed in
+atlas-test-rule.md. No ATLAS data had arrived when this statement was written.
+
+The ending .01 is my own label, not an official number.
+
+The work was done with AI agents (Claude, Anthropic) under my direction.
+
+SHA-256 of the files that belong to this statement. REPORT-2026-12-31.md and
+analysis-code-2026-12-31.zip are kept by me and are not part of the public record:
+1da7b6823de4b1bbc009d12936f522a695b9bea7284ca535cd131b7943cbb520  REPORT-2026-12-31.md
+42f7694786ce6f8e78962483817591e4755076a023f20411c940d68f07f3c747  TIC233744552-30min.csv
+895cd12b7a7379acb1d5b2b38be570e628ce1b574b966f9bce3a98422c224bf9  analysis-code-2026-12-31.zip
+99a38e88d455d57d93a5c7b894851facc25feee3746e1397a42d1802363a068d  atlas-test-rule.md
+410f2f5a74f0695391ee54e62ee27a0a8d9d1a403220ef1eefb582e534e68326  candidate.csv
+7aaae8fcfd75e607e9cbd48ce049080e0ab244b7b7a56a7efb7c1d0fa8958283  fig1-transit.pdf
+5f0f9e2f6d347f866fa28358e7fa7fea6f9d136eed2dc6b2e109b02d3aae04cb  fig1-transit.png
+a3d23760b5ec57f8afaf1e2116bad8be8d6917c96f6a655b7e789b8556ca3d14  fit-TIC233744552.json
